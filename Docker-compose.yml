@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  telegram-bot:
+    build: .
+    container_name: yandexgpt-telegram-bot
+    restart: unless-stopped
+    environment:
+      - TELEGRAM_TOKEN=${TELEGRAM_TOKEN}
+      - TOKEN_YANDEX=${TOKEN_YANDEX}
+      - YANDEX_FOLDER_ID=${YANDEX_FOLDER_ID}
+    env_file:
+      - .env
+    networks:
+      - bot-network
+networks:
+  bot-network:
+    driver: bridge

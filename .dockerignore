@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.md
+*.md
+.vscode
+.idea
+*.log
+tmp/
+Dockerfile
+docker-compose*.yml
